@@ -104,6 +104,9 @@
 <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap"></noscript>
 <style>
+.brandlink{display:flex;align-items:center;text-decoration:none;flex:none}
+.brandlogo{display:block;height:44px;width:auto}
+@media (max-width:760px){.brandlogo{height:36px}}
 body{margin:0;background:#FFFFFF}
 a{color:#0F766E}a:hover{color:#0A4F49}
 .bs *{box-sizing:border-box}
@@ -734,10 +737,7 @@ body{overscroll-behavior-x:none}
 <div class="fxl" aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none; z-index: 60"></div>
 <header class="glasshead">
 <nav aria-label="{{t.navAria}}" class="glassnav">
- <a href="index.html#top" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #1F3B64">
-  <span style="width: 40px; height: 40px; border-radius: 13px; background: linear-gradient(135deg, #0F766E, #14B8A6); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" viewBox="0 0 200 180" width="24" height="22"><path d="M100 170 C40 125 8 92 8 55 C8 27 30 8 56 8 C76 8 92 19 100 35 C108 19 124 8 144 8 C170 8 192 27 192 55 C192 92 160 125 100 170 Z" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linejoin="round"></path><path d="M34 92 H72 L84 70 L98 120 L114 52 L126 92 H166" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
-  <span style="font-family: {{fontHead}}; font-weight: 700; font-size: 22px">{{t.brand}}</span>
- </a>
+ <a href="index.html#top" class="brandlink" aria-label="{{t.brand}}"><img class="brandlogo" src="img/logo.svg" alt="{{t.brand}}" width="176" height="44"></a>
  <a class="navlink" href="index.html#doctors" style="display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 500"><span class="flipx" style="display: flex"><svg aria-hidden="true" focusable="false" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>{{t.allDoctors}}</a>
 <div style="display: flex; align-items: center; gap: 10px">
  <div style="position: relative">
