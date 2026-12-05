@@ -111,11 +111,11 @@
 .brandlogo{display:block;height:44px;width:auto}
 @media (max-width:760px){.brandlogo{height:36px}}
 body{margin:0;background:#FBFCFB}
-a{color:#0E7C4B}
+a{color:#14A05A}
 .bs *{box-sizing:border-box}
 .bs h1,.bs h2,.bs h3,.bs p{margin:0}
-.bs ::selection{background:rgba(34,184,110,.22)}
-.bs :focus-visible{outline:3px solid rgba(14,124,75,.45);outline-offset:3px}
+.bs ::selection{background:rgba(47,199,120,.22)}
+.bs :focus-visible{outline:3px solid rgba(20,160,90,.45);outline-offset:3px}
 .bs button{font:inherit}
 /* press feedback */
 .bs .pill{transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .3s,background-color .3s,color .3s,border-color .3s}
@@ -123,7 +123,7 @@ a{color:#0E7C4B}
 .bs .pill:active{transform:scale(.97);transition-duration:.08s}
 /* stepper */
 .bs .stepline{position:relative;flex:1;height:2px;border-radius:2px;background:#DCE6E0;overflow:hidden}
-.bs .stepline i{position:absolute;inset:0;background:#0E7C4B;transform-origin:100% 50%;transition:transform .8s cubic-bezier(.32,.72,0,1)}
+.bs .stepline i{position:absolute;inset:0;background:#3FD486;transform-origin:100% 50%;transition:transform .8s cubic-bezier(.32,.72,0,1)}
 .bs .stepdot{transition:background-color .4s,color .4s,border-color .4s,transform .5s cubic-bezier(.3,1.6,.45,1)}
 /* step 1 grid */
 .bs .dcard{border:none;background:none;padding:0;cursor:pointer;text-align:start;color:inherit;display:flex;flex-direction:column;gap:16px;animation:cardIn .8s cubic-bezier(.16,1,.3,1) both}
@@ -141,9 +141,9 @@ a{color:#0E7C4B}
 .bs .dcard:hover .bkc-g{background:rgba(255,255,255,.74)}
 .bs .bkc-n{font-size:23px;font-weight:800;line-height:1.25;color:#0F1F1A}
 .bs .bkc-bio{font-size:14px;line-height:1.6;color:#3F4E48;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.bs .bkc-m{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:#0E7C4B}
+.bs .bkc-m{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:#14A05A}
 .bs .dgo{margin-top:10px;height:48px;border-radius:14px;background:#0F1F1A;color:#FFFFFF;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:800;font-size:15px;transition:background-color .35s,opacity .3s}
-.bs .dcard:hover .dgo,.bs .dcard:focus-visible .dgo{background:#0E7C4B}
+.bs .dcard:hover .dgo,.bs .dcard:focus-visible .dgo{background:#3FD486}
 .bs .dcard:active .dimgbox{transform:scale(.98);transition-duration:.1s}
 .bs .picking .dcard:not(.chosen){animation:cardOut .22s cubic-bezier(.4,0,1,1) forwards}
 .bs .picking .dcard.chosen .dgo{opacity:0}
@@ -160,9 +160,9 @@ a{color:#0E7C4B}
 .bs .slot{transition:background-color .3s,color .3s,border-color .3s,transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
 .bs .slot:hover{transform:translateY(-2px)}
 .bs .slot:active{transform:scale(.96)}
-.bs .slot[aria-pressed="true"]{box-shadow:0 12px 24px -14px rgba(14,124,75,.8);animation:sel .45s cubic-bezier(.3,1.6,.45,1)}
+.bs .slot[aria-pressed="true"]{box-shadow:0 12px 24px -14px rgba(20,160,90,.8);animation:sel .45s cubic-bezier(.3,1.6,.45,1)}
 .bs input{transition:border-color .25s,box-shadow .25s}
-.bs input:focus{outline:none;border-color:#0E7C4B !important;box-shadow:0 0 0 4px rgba(14,124,75,.15)}
+.bs input:focus{outline:none;border-color:#14A05A !important;box-shadow:0 0 0 4px rgba(20,160,90,.15)}
 .bs .shake.s2{animation-name:shake2}
 .bs .shake{animation:shake .45s cubic-bezier(.36,.07,.19,.97);border-color:#DC2626 !important}
 .bs .spin{animation:spin .8s linear infinite}
@@ -222,10 +222,10 @@ a{color:#0E7C4B}
 .bs .mdl > *{animation:bkIn .6s cubic-bezier(.16,1,.3,1) both}
 .bs .mdl > *:nth-child(2){animation-delay:.06s}.bs .mdl > *:nth-child(3){animation-delay:.12s}.bs .mdl > *:nth-child(4){animation-delay:.18s}.bs .mdl > *:nth-child(5){animation-delay:.24s}.bs .mdl > *:nth-child(6){animation-delay:.3s}
 .bs .drop{transition:border-color .3s,background-color .3s,transform .35s cubic-bezier(.2,.8,.2,1)}
-.bs .drop:hover{border-color:#0E7C4B;background:#EEF8F5}
+.bs .drop:hover{border-color:#14A05A;background:#EEF8F5}
 .bs .drop:hover .drop-ic{transform:translateY(-3px)}
 .bs .drop-ic{transition:transform .4s cubic-bezier(.16,1,.3,1)}
-.bs .drop.over{border-color:#0E7C4B;background:#E6F6F2;transform:scale(1.015)}
+.bs .drop.over{border-color:#14A05A;background:#E6F6F2;transform:scale(1.015)}
 .bs .drop.over .drop-ic{transform:translateY(-6px) scale(1.06)}
 .bs .fitem{animation:fIn .45s cubic-bezier(.2,1.1,.3,1) both}
 .bs .mdl-x{transition:background-color .25s,transform .25s}.bs .mdl-x:hover{background:#E6EEEC;transform:rotate(90deg)}
@@ -234,22 +234,22 @@ a{color:#0E7C4B}
 @keyframes mdIn{from{opacity:0;transform:translateY(30px) scale(.96)}to{opacity:1;transform:none}}
 @keyframes mdOut{to{opacity:0;transform:translateY(16px) scale(.97)}}
 @keyframes fIn{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}
-.bs .lchip{display:flex;align-items:center;gap:6px;height:40px;padding:0 12px;border-radius:999px;border:1px solid rgba(14,124,75,.18);background:rgba(255,255,255,.7);color:#0F1F1A;font:700 13px/1 'IBM Plex Sans','Tajawal',sans-serif;cursor:pointer}
-.bs .lchip svg{color:#0E7C4B}
+.bs .lchip{display:flex;align-items:center;gap:6px;height:40px;padding:0 12px;border-radius:999px;border:1px solid rgba(20,160,90,.18);background:rgba(255,255,255,.7);color:#0F1F1A;font:700 13px/1 'IBM Plex Sans','Tajawal',sans-serif;cursor:pointer}
+.bs .lchip svg{color:#14A05A}
 .bs .lchip .lchev{transition:transform .35s cubic-bezier(.16,1,.3,1);color:#5E6B66}
 .bs .lchip[aria-expanded="true"] .lchev{transform:rotate(180deg)}
 .bs .lpop{position:absolute;top:calc(100% + 10px);inset-inline-end:-46px;min-width:176px;padding:6px;border-radius:18px;background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);border:1px solid rgba(255,255,255,.8);box-shadow:0 24px 50px -20px rgba(15,31,26,.4);display:flex;flex-direction:column;gap:2px;transform-origin:top center;animation:popIn .32s cubic-bezier(.2,1.1,.3,1) both;z-index:5}
 .bs .lpop-i{display:flex;align-items:center;justify-content:space-between;gap:12px;height:44px;padding:0 14px;border:none;border-radius:12px;background:transparent;color:#1D2E28;font:600 15px/1 'Tajawal','IBM Plex Sans',sans-serif;cursor:pointer;text-align:start}
 .bs .lpop-i:hover{background:#F2F8F4}
-.bs .lpop-i.on{background:#E8F7EE;color:#0E7C4B;font-weight:800}
+.bs .lpop-i.on{background:#E8F7EE;color:#14A05A;font-weight:800}
 .bs .lpop-dot{width:8px;height:8px;border-radius:50%;background:transparent}
-.bs .lpop-i.on .lpop-dot{background:#0E7C4B;box-shadow:0 0 0 4px rgba(14,124,75,.15)}
+.bs .lpop-i.on .lpop-dot{background:#3FD486;box-shadow:0 0 0 4px rgba(20,160,90,.15)}
 @keyframes popIn{from{opacity:0;transform:translateY(-6px) scale(.94)}to{opacity:1;transform:none}}
 
 .bs .fst{font-weight:700;font-size:12px}
 .bs .fst-wait{color:#8A9690}
-.bs .fst-up{color:#0E7C4B;display:inline-flex;align-items:center;gap:6px}
-.bs .fst-up::before{content:"";width:11px;height:11px;border-radius:50%;border:2px solid rgba(14,124,75,.25);border-top-color:#0E7C4B;animation:spin .8s linear infinite}
+.bs .fst-up{color:#14A05A;display:inline-flex;align-items:center;gap:6px}
+.bs .fst-up::before{content:"";width:11px;height:11px;border-radius:50%;border:2px solid rgba(20,160,90,.25);border-top-color:#14A05A;animation:spin .8s linear infinite}
 .bs .fst-ok{color:#16A34A}
 .bs .fst-ok::before{content:"✓ "}
 .bs .fst-err,.bs .fst-big{color:#DC2626}
@@ -266,7 +266,7 @@ a{color:#0E7C4B}
 
 /* real doctors: navy studio card, white on hover */
 .bs .dimgbox{background:#0A1712;transition:box-shadow .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1),background-color .65s cubic-bezier(.4,0,.2,1)}
-.bs .dimgbox::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(70% 48% at 50% 30%,rgba(63,212,134,.2),rgba(63,212,134,0) 70%),radial-gradient(90% 60% at 50% 110%,rgba(56,96,180,.28),rgba(56,96,180,0) 70%);transition:opacity .65s}
+.bs .dimgbox::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(62% 46% at 50% 34%,rgba(63,212,134,.34),rgba(63,212,134,.10) 48%,rgba(63,212,134,0) 74%),linear-gradient(135deg,rgba(63,212,134,0) 62%,rgba(63,212,134,.07) 62%,rgba(63,212,134,.07) 67%,rgba(63,212,134,0) 67%,rgba(63,212,134,0) 71%,rgba(63,212,134,.07) 71%,rgba(63,212,134,.07) 76%,rgba(63,212,134,0) 76%);transition:opacity .65s}
 .bs .dimgbox::after{background:linear-gradient(180deg,rgba(10,23,18,0) 50%,rgba(10,23,18,.55) 100%);transition:opacity .65s}
 .bs .dimg{position:absolute;left:0;right:0;bottom:0;top:9%;width:100%;height:91%;object-fit:cover;object-position:50% 0% !important;transform-origin:50% 0%;transition:transform 1.2s cubic-bezier(.16,1,.3,1),filter .65s}
 @media (hover:hover){
@@ -274,15 +274,15 @@ a{color:#0E7C4B}
   .bs .dcard:hover .dimgbox::before,.bs .dcard:hover .dimgbox::after{opacity:0}
   .bs .dcard:hover .dimg{transform:scale(1.04);filter:drop-shadow(0 22px 30px rgba(15,31,26,.22))}
   .bs .dcard:hover .bkc-exp{background:#F1F6F3;border-color:#E3ECE6;color:#0F1F1A}
-  .bs .dcard:hover .bkc-exp b{color:#0E7C4B}
+  .bs .dcard:hover .bkc-exp b{color:#14A05A}
 }
 .bs .bkc-on{background:rgba(255,255,255,.94);-webkit-backdrop-filter:none;backdrop-filter:none}
 .bs .bkc-exp{position:absolute;z-index:3;top:16px;inset-inline-end:16px;display:flex;flex-direction:column;align-items:center;min-width:62px;padding:8px 10px;border-radius:16px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);color:rgba(255,255,255,.82);font-size:11px;font-weight:600;line-height:1.2;text-align:center;transition:background-color .65s,border-color .65s,color .65s}
 .bs .bkc-exp b{font-size:22px;font-weight:800;color:#FFFFFF;line-height:1.05;transition:color .65s}
 @media (max-width:760px){ .bs .bkc-on{max-width:calc(100% - 16px);inset-inline:8px auto;top:8px;height:26px;padding:0 9px;font-size:10.5px;gap:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block;line-height:26px} .bs .bkc-exp{top:40px;inset-inline-end:8px;min-width:48px;padding:5px 6px;border-radius:12px;font-size:9.5px} .bs .bkc-exp b{font-size:17px} }
 
-.bs .bk-photo{background:#0A1712 !important}
-.bs .bk-photo::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(70% 48% at 50% 30%,rgba(63,212,134,.2),rgba(63,212,134,0) 70%)}
+.bs .bk-photo{background:#0B1813 !important}
+.bs .bk-photo::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(62% 46% at 50% 34%,rgba(63,212,134,.34),rgba(63,212,134,.10) 48%,rgba(63,212,134,0) 74%),linear-gradient(135deg,rgba(63,212,134,0) 62%,rgba(63,212,134,.07) 62%,rgba(63,212,134,.07) 67%,rgba(63,212,134,0) 67%,rgba(63,212,134,0) 71%,rgba(63,212,134,.07) 71%,rgba(63,212,134,.07) 76%,rgba(63,212,134,0) 76%)}
 .bs .bk-img{position:relative;object-position:50% 0% !important;padding-top:8%;box-sizing:border-box}
 </style>
 
@@ -453,8 +453,8 @@ html,body{overflow-x:clip}
   .bs .mq{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding:18px 14px 0;position:relative;z-index:3}
   .bs .mq-t{display:flex;flex-direction:column;align-items:center;gap:8px;padding:14px 4px 12px;border-radius:20px;background:#FFFFFF;border:1px solid #E3ECE6;color:#0F1F1A;text-decoration:none;box-shadow:0 12px 26px -20px rgba(15,31,26,.45);animation:mqIn .7s cubic-bezier(.16,1,.3,1) both}
   .bs .mq-t:nth-child(2){animation-delay:.06s}.bs .mq-t:nth-child(3){animation-delay:.12s}.bs .mq-t:nth-child(4){animation-delay:.18s}
-  .bs .mq-ic{width:44px;height:44px;border-radius:14px;background:#E8F4EC;color:#0E7C4B;display:flex;align-items:center;justify-content:center;font-size:21px}
-  .bs .mq-hot .mq-ic{background:#0E7C4B;color:#FFFFFF}
+  .bs .mq-ic{width:44px;height:44px;border-radius:14px;background:#E8F4EC;color:#14A05A;display:flex;align-items:center;justify-content:center;font-size:21px}
+  .bs .mq-hot .mq-ic{background:#3FD486;color:#0B1813}
   .bs .mq-t b{font-size:12px;font-weight:700;text-align:center;line-height:1.3}
   .bs .mq-t:active{transform:scale(.94);transition:transform .06s}
   @keyframes mqIn{from{opacity:0;transform:translate3d(0,18px,0) scale(.96)}to{opacity:1;transform:none}}
@@ -463,7 +463,7 @@ html,body{overflow-x:clip}
   /* bottom action bar (appears once the hero is behind you) */
   .bs .mbar{display:flex;position:fixed;z-index:70;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));gap:8px;padding:8px;border-radius:22px;background:rgba(255,255,255,.97);box-shadow:0 18px 40px -16px rgba(15,31,26,.5),0 0 0 1px rgba(15,31,26,.06);transform:translate3d(0,150%,0);transition:transform .55s cubic-bezier(.16,1,.3,1);will-change:transform}
   .bs .mbar.show{transform:none}
-  .bs .mbar-book{flex:1;height:52px;border-radius:16px;background:#0E7C4B;color:#FFFFFF;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:10px;font-weight:800;font-size:16px}
+  .bs .mbar-book{flex:1;height:52px;border-radius:16px;background:#3FD486;color:#0B1813;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:10px;font-weight:800;font-size:16px}
   .bs .mbar-ic{display:flex;font-size:19px}
   .bs .mbar-wa{flex:none;width:52px;height:52px;border-radius:16px;background:#25D366;color:#FFFFFF;display:flex;align-items:center;justify-content:center;font-size:24px;text-decoration:none}
   .bs .mbar a{transition:transform .2s cubic-bezier(.2,.8,.2,1)}
@@ -553,7 +553,7 @@ html,body{overflow-x:clip}
   .bs #consult [style*="grid-template-columns: repeat(3, minmax(0"] > div + div{border-top:1px solid #EEF3F0 !important}
   .bs #consult [style*="grid-template-columns: repeat(3, minmax(0"] > div > span{width:34px !important;height:34px !important;border-radius:11px !important;flex:none}
   .bs #consult [style*="grid-template-columns: repeat(3, minmax(0"] b{font-size:14.5px !important;flex:1}
-  .bs #consult [style*="grid-template-columns: repeat(3, minmax(0"] > div::after{content:counter(cstep);flex:none;width:24px;height:24px;border-radius:50%;background:#E8F4EC;color:#0E7C4B;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center}
+  .bs #consult [style*="grid-template-columns: repeat(3, minmax(0"] > div::after{content:counter(cstep);flex:none;width:24px;height:24px;border-radius:50%;background:#E8F4EC;color:#14A05A;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center}
   .bs #consult a[href="booking.html"]{height:56px !important;border-radius:18px !important}
 }
 
@@ -562,7 +562,7 @@ html,body{overflow-x:clip}
   /* one rhythm for every section title: aligned to the reading side, with a small teal accent */
   .bs section[id]:not(#top):not(#contact) .rise[style*="text-align: center"],.bs .rv-head{text-align:start !important;align-items:flex-start !important;margin-inline:0 !important}
   .bs section[id]:not(#top):not(#contact) h2,.bs .rv-head h2{text-align:start !important;font-size:30px !important;line-height:1.22 !important}
-  .bs section[id]:not(#top):not(#contact) h2::before,.bs .rv-head h2::before{content:"";display:block;width:34px;height:4px;border-radius:4px;margin-bottom:14px;background:linear-gradient(90deg,#0E7C4B,#3FD486)}
+  .bs section[id]:not(#top):not(#contact) h2::before,.bs .rv-head h2::before{content:"";display:block;width:34px;height:4px;border-radius:4px;margin-bottom:14px;background:#3FD486}
   .bs .rv-head{padding:0 18px !important}
 
   /* hero photo breathes slowly (transform only) */
@@ -574,7 +574,7 @@ html,body{overflow-x:clip}
   .bs #contact > .rise{isolation:isolate;border-radius:30px !important}
   .bs #contact > .rise::before,.bs #contact > .rise::after{content:"";position:absolute;z-index:-1;width:320px;height:320px;border-radius:50%;pointer-events:none;will-change:transform}
   .bs #contact > .rise::before{top:-120px;inset-inline-start:-90px;background:radial-gradient(circle,rgba(63,212,134,.55),rgba(63,212,134,0) 65%);animation:orbA 9s ease-in-out infinite alternate}
-  .bs #contact > .rise::after{bottom:-140px;inset-inline-end:-110px;background:radial-gradient(circle,rgba(96,165,250,.38),rgba(96,165,250,0) 65%);animation:orbB 11s ease-in-out infinite alternate}
+  .bs #contact > .rise::after{bottom:-140px;inset-inline-end:-110px;background:radial-gradient(circle,rgba(63,212,134,.38),rgba(63,212,134,0) 65%);animation:orbB 11s ease-in-out infinite alternate}
   @keyframes orbA{to{transform:translate3d(90px,120px,0) scale(1.15)}}
   @keyframes orbB{to{transform:translate3d(-80px,-110px,0) scale(1.2)}}
   .bs #contact h2{font-size:30px !important}
@@ -582,7 +582,7 @@ html,body{overflow-x:clip}
 
   /* stories: softer, more editorial quote cards */
   .bs #stories figure{position:relative;overflow:hidden;border:0 !important;border-radius:24px !important;box-shadow:0 18px 40px -30px rgba(15,31,26,.45)}
-  .bs #stories figure::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,#0E7C4B,#3FD486)}
+  .bs #stories figure::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:#3FD486}
   .bs #stories blockquote{font-size:16px !important}
 }
 .bs > section.off .hero-img,.bs > section.off .rise::before,.bs > section.off .rise::after{animation-play-state:paused}
@@ -652,10 +652,10 @@ body{overscroll-behavior-x:none}
 <main style="max-width: 1360px; margin: 0 auto; padding: 56px 28px 120px">
 
 <sc-if value="{{step1}}" hint-placeholder-val="{{true}}">
- <a class="back bk-in" href="index.html#top" onClick="{{goHome}}" style="height: 44px; padding: 0 16px 0 18px; border-radius: 12px; background: #F2F8F4; color: #0E7C4B; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 15px; margin-bottom: 26px"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>{{t.backHome}}</a>
+ <a class="back bk-in" href="index.html#top" onClick="{{goHome}}" style="height: 44px; padding: 0 16px 0 18px; border-radius: 12px; background: #F2F8F4; color: #14A05A; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 15px; margin-bottom: 26px"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>{{t.backHome}}</a>
  <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px; margin-bottom: 34px">
   <div style="display: flex; flex-direction: column; gap: 12px; max-width: 640px">
-   <span class="bk-in" style="font-size: 14px; font-weight: 700; color: #0E7C4B">{{t.step1of2}}</span>
+   <span class="bk-in" style="font-size: 14px; font-weight: 700; color: #14A05A">{{t.step1of2}}</span>
    <h1 class="bk-in" style="animation-delay: 0.05s; font-weight: 800; font-size: 56px; line-height: 1.12; color: #0F1F1A">{{t.chooseTitle}}</h1>
    <p class="bk-in" style="animation-delay: 0.1s; font-size: 18px; line-height: 1.7; color: #4D5A55">{{t.chooseLede}}</p>
   </div>
@@ -686,37 +686,37 @@ body{overscroll-behavior-x:none}
 
 <sc-if value="{{step2}}" hint-placeholder-val="{{false}}">
  <div class="{{leaveCls}}">
- <button type="button" class="back bk-in" onClick="{{back}}" style="height: 44px; padding: 0 16px 0 18px; border-radius: 12px; border: none; background: #F2F8F4; color: #0E7C4B; display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 15px; cursor: pointer; margin-bottom: 26px"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>{{t.backToDocs}}</button>
+ <button type="button" class="back bk-in" onClick="{{back}}" style="height: 44px; padding: 0 16px 0 18px; border-radius: 12px; border: none; background: #F2F8F4; color: #14A05A; display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 15px; cursor: pointer; margin-bottom: 26px"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>{{t.backToDocs}}</button>
  <div style="display: grid; grid-template-columns: 520px minmax(0, 1fr); gap: 56px; align-items: start">
 
   <div style="position: sticky; top: 104px; display: flex; flex-direction: column; gap: 18px">
    <div class="bk-photo">
     <img class="bk-img" src="{{doc.img}}" alt="{{doc.name}}" style="object-position: {{doc.pos}}">
     <div class="bk-in" aria-hidden="true" style="animation-delay: 0.45s; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,24,19,0) 55%, rgba(11,24,19,0.75) 100%)"></div>
-    <span class="bk-in" style="animation-delay: 0.55s; position: absolute; top: 18px; inset-inline-start: 18px; padding: 8px 14px; border-radius: 999px; background: rgba(14,124,75,0.88); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); color: #FFFFFF; font-size: 13px; font-weight: 700">{{doc.spec}}</span>
+    <span class="bk-in" style="animation-delay: 0.55s; position: absolute; top: 18px; inset-inline-start: 18px; padding: 8px 14px; border-radius: 999px; background: rgba(20,160,90,0.88); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); color: #FFFFFF; font-size: 13px; font-weight: 700">{{doc.spec}}</span>
     <div class="bk-in" style="animation-delay: 0.6s; position: absolute; bottom: 20px; inset-inline: 20px; display: flex; gap: 8px; flex-wrap: wrap">
-     <span style="display: flex; align-items: center; gap: 6px; padding: 8px 12px; border-radius: 12px; background: rgba(255,255,255,0.92); font-size: 13px; font-weight: 700; color: #0F1F1A"><span style="display: flex; color: #0E7C4B"><svg aria-hidden="true" focusable="false" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"></path><rect x="2" y="6" width="14" height="12" rx="2"></rect></svg></span>{{t.videoConsult}}</span>
-     <span style="display: flex; align-items: center; gap: 6px; padding: 8px 12px; border-radius: 12px; background: rgba(255,255,255,0.92); font-size: 13px; font-weight: 700; color: #0F1F1A"><span style="display: flex; color: #0E7C4B"><svg aria-hidden="true" focusable="false" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="m5 8 6 6"></path><path d="m4 14 6-6 2-3"></path><path d="M2 5h12"></path><path d="M7 2h1"></path><path d="m22 22-5-10-5 10"></path><path d="M14 18h6"></path></svg></span>{{t.withInterp}}</span>
+     <span style="display: flex; align-items: center; gap: 6px; padding: 8px 12px; border-radius: 12px; background: rgba(255,255,255,0.92); font-size: 13px; font-weight: 700; color: #0F1F1A"><span style="display: flex; color: #14A05A"><svg aria-hidden="true" focusable="false" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"></path><rect x="2" y="6" width="14" height="12" rx="2"></rect></svg></span>{{t.videoConsult}}</span>
+     <span style="display: flex; align-items: center; gap: 6px; padding: 8px 12px; border-radius: 12px; background: rgba(255,255,255,0.92); font-size: 13px; font-weight: 700; color: #0F1F1A"><span style="display: flex; color: #14A05A"><svg aria-hidden="true" focusable="false" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="m5 8 6 6"></path><path d="m4 14 6-6 2-3"></path><path d="M2 5h12"></path><path d="M7 2h1"></path><path d="m22 22-5-10-5 10"></path><path d="M14 18h6"></path></svg></span>{{t.withInterp}}</span>
     </div>
    </div>
   </div>
 
   <div style="display: flex; flex-direction: column; gap: 28px">
    <div style="display: flex; flex-direction: column; gap: 10px">
-    <span class="bk-in" style="animation-delay: 0.25s; font-size: 14px; font-weight: 700; color: #0E7C4B">{{t.step2of2}}</span>
+    <span class="bk-in" style="animation-delay: 0.25s; font-size: 14px; font-weight: 700; color: #14A05A">{{t.step2of2}}</span>
     <h1 class="bk-in" style="animation-delay: 0.3s; font-weight: 800; font-size: 52px; line-height: 1.12; color: #0F1F1A">{{doc.name}}</h1>
     <p class="bk-in" style="animation-delay: 0.35s; font-size: 19px; color: #4D5A55">{{doc.spec}} — {{doc.bio}}</p>
    </div>
    <dl class="bk-in" style="animation-delay: 0.4s; margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px">
     <div style="padding: 16px 18px; border-radius: 18px; background: #F2F8F4"><dt style="font-size: 13px; color: #5E6B66">{{t.hospital}}</dt><dd style="margin: 4px 0 0; font-weight: 800; font-size: 15.5px">{{doc.hosp}} · {{doc.city}}</dd></div>
     <div style="padding: 16px 18px; border-radius: 18px; background: #F2F8F4"><dt style="font-size: 13px; color: #5E6B66">{{t.experience}}</dt><dd style="margin: 4px 0 0; font-weight: 800; font-size: 15.5px">{{doc.exp}} {{t.expShort}}</dd></div>
-    <div style="padding: 16px 18px; border-radius: 18px; background: #F2F8F4"><dt style="font-size: 13px; color: #5E6B66">{{t.priceLbl}}</dt><dd style="margin: 4px 0 0; font-weight: 800; font-size: 15.5px; color: #0E7C4B">{{t.priceVal}}</dd></div>
+    <div style="padding: 16px 18px; border-radius: 18px; background: #F2F8F4"><dt style="font-size: 13px; color: #5E6B66">{{t.priceLbl}}</dt><dd style="margin: 4px 0 0; font-weight: 800; font-size: 15.5px; color: #14A05A">{{t.priceVal}}</dd></div>
    </dl>
 
    <div class="bk-in" style="animation-delay: 0.48s; border-radius: 30px; background: #FFFFFF; border: 1px solid #E2EFE7; box-shadow: inset 0 1px 0 rgba(255,255,255,0.6), 0 40px 80px -50px rgba(11,24,19,0.35); padding: 34px; display: flex; flex-direction: column; gap: 24px">
     <h2 style="font-weight: 800; font-size: 28px">{{t.completeTitle}}</h2>
     <div style="display: flex; align-items: flex-start; gap: 14px; padding: 18px 20px; border-radius: 18px; background: #F2F8F4; border: 1px solid #DCEDE9">
-     <span style="flex: none; width: 44px; height: 44px; border-radius: 14px; background: #FFFFFF; color: #0E7C4B; display: flex; align-items: center; justify-content: center; font-size: 22px"><svg aria-hidden="true" focusable="false" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path><path d="m9 16 2 2 4-4"></path></svg></span>
+     <span style="flex: none; width: 44px; height: 44px; border-radius: 14px; background: #FFFFFF; color: #14A05A; display: flex; align-items: center; justify-content: center; font-size: 22px"><svg aria-hidden="true" focusable="false" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path><path d="m9 16 2 2 4-4"></path></svg></span>
      <span style="display: flex; flex-direction: column; gap: 4px"><b style="font-size: 16.5px; color: #0F1F1A">{{t.apptTitle}}</b><span style="font-size: 15px; line-height: 1.7; color: #4D5A55">{{t.apptBody}}</span></span>
     </div>
 
@@ -732,8 +732,8 @@ body{overscroll-behavior-x:none}
        <div style="position: relative"><input id="pweight" class="{{weightCls}}" type="number" inputmode="decimal" min="1" max="300" step="0.1" required aria-required="true" aria-invalid="{{weightErr}}" placeholder="{{t.weightPh}}" onInput="{{setWeight}}" style="height: 54px; border-radius: 14px; border: 1px solid #D5E3DB; background: #FFFFFF; padding: 0 16px; font: inherit; font-size: 16px; color: #1D2E28; width: 100%; padding-inline-end: 56px"><span style="position: absolute; inset-inline-end: 16px; top: 50%; transform: translateY(-50%); font-size: 14px; color: #5E6B66; pointer-events: none">{{t.kg}}</span></div>
        <sc-if value="{{weightErr}}" hint-placeholder-val="{{false}}"><span class="fadeup" role="alert" style="font-size: 13px; color: #DC2626; font-weight: 600">{{t.weightErr}}</span></sc-if></div>
      </div>
-     <button type="button" class="pill" onClick="{{next}}" aria-disabled="{{notReady}}" style="{{goStyle}} height: 60px; border-radius: 16px; border: none; background: #0E7C4B; color: #FFFFFF; display: flex; align-items: center; justify-content: center; gap: 10px; font-weight: 800; font-size: 17px; cursor: pointer; box-shadow: 0 18px 30px -18px rgba(14,124,75,0.9)"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4"/><path d="M7 9l5-5 5 5"/><path d="M5 20h14"/></svg>{{t.nextUpload}}</button>
-     <sc-if value="{{notReady}}" hint-placeholder-val="{{true}}"><span style="font-size: 13.5px; color: #0E7C4B; font-weight: 600; text-align: center">{{t.fillHint}}</span></sc-if>
+     <button type="button" class="pill" onClick="{{next}}" aria-disabled="{{notReady}}" style="{{goStyle}} height: 60px; border-radius: 16px; border: none; background: #3FD486; color: #0B1813; display: flex; align-items: center; justify-content: center; gap: 10px; font-weight: 800; font-size: 17px; cursor: pointer; box-shadow: 0 18px 30px -18px rgba(20,160,90,0.9)"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4"/><path d="M7 9l5-5 5 5"/><path d="M5 20h14"/></svg>{{t.nextUpload}}</button>
+     <sc-if value="{{notReady}}" hint-placeholder-val="{{true}}"><span style="font-size: 13.5px; color: #14A05A; font-weight: 600; text-align: center">{{t.fillHint}}</span></sc-if>
      <span style="font-size: 13.5px; color: #5E6B66; text-align: center; line-height: 1.7">{{t.afterUpload}}<br>{{t.payMethods}}</span>
     </sc-if>
     <sc-if value="{{sent}}" hint-placeholder-val="{{false}}">
@@ -744,11 +744,11 @@ body{overscroll-behavior-x:none}
      <sc-if value="{{needAttach}}" hint-placeholder-val="{{false}}">
       <div class="fadeup" style="animation-delay: .3s; border-radius: 18px; border: 1px dashed #9FD3C9; background: #F4FBF7; padding: 16px 18px; display: flex; flex-direction: column; gap: 10px">
        <b style="font-size: 15px; color: #0F1F1A">{{t.attachNote}}</b>
-       <sc-for list="{{fileList}}" as="f" hint-placeholder-count="2"><span style="display: flex; align-items: center; gap: 10px; font-size: 14px; color: #1D2E28"><span style="display: flex; color: #0E7C4B"><svg aria-hidden="true" focusable="false" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="m9 15 2 2 4-4"></path></svg></span><span dir="auto" style="flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{f.name}}</span><span style="color: #8A9690; font-size: 12.5px">{{f.size}}</span></span></sc-for>
+       <sc-for list="{{fileList}}" as="f" hint-placeholder-count="2"><span style="display: flex; align-items: center; gap: 10px; font-size: 14px; color: #1D2E28"><span style="display: flex; color: #14A05A"><svg aria-hidden="true" focusable="false" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="m9 15 2 2 4-4"></path></svg></span><span dir="auto" style="flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{f.name}}</span><span style="color: #8A9690; font-size: 12.5px">{{f.size}}</span></span></sc-for>
       </div>
      </sc-if>
      <div style="display: flex; gap: 10px">
-      <a class="pill" href="{{waHref}}" target="_blank" rel="noopener" style="flex: 1; height: 50px; border-radius: 14px; background: #F2F8F4; color: #0E7C4B; text-decoration: none; display: flex; align-items: center; justify-content: center; gap: 8px; font-weight: 700; font-size: 15px">{{t.reopenWa}}</a>
+      <a class="pill" href="{{waHref}}" target="_blank" rel="noopener" style="flex: 1; height: 50px; border-radius: 14px; background: #F2F8F4; color: #14A05A; text-decoration: none; display: flex; align-items: center; justify-content: center; gap: 8px; font-weight: 700; font-size: 15px">{{t.reopenWa}}</a>
       <button type="button" class="pill" onClick="{{reset}}" style="flex: 1; height: 50px; border-radius: 14px; border: 1px solid #D5E3DB; background: #FFFFFF; color: #1D2E28; font-weight: 700; font-size: 15px; cursor: pointer">{{t.editBooking}}</button>
      </div>
     </sc-if>
@@ -764,12 +764,12 @@ body{overscroll-behavior-x:none}
   <div class="mdl" role="dialog" aria-modal="true" aria-labelledby="mdl-t" style="position: relative; width: min(620px, 100%); max-height: calc(100vh - 48px); overflow: auto; border-radius: 28px; background: #FFFFFF; box-shadow: 0 50px 100px -30px rgba(11,24,19,0.55); padding: 32px; display: flex; flex-direction: column; gap: 20px">
    <button type="button" class="mdl-x" onClick="{{closeModal}}" aria-label="{{t.close}}" style="position: absolute; top: 18px; inset-inline-end: 18px; width: 40px; height: 40px; border-radius: 12px; border: none; background: #F1F5F4; color: #1D2E28; font-size: 20px; cursor: pointer; display: flex; align-items: center; justify-content: center">✕</button>
    <div style="display: flex; flex-direction: column; gap: 8px; padding-inline-end: 44px">
-    <span style="font-size: 13.5px; font-weight: 700; color: #0E7C4B">{{t.lastStep}}</span>
+    <span style="font-size: 13.5px; font-weight: 700; color: #14A05A">{{t.lastStep}}</span>
     <h2 id="mdl-t" style="font-weight: 800; font-size: 30px; line-height: 1.2; color: #0F1F1A">{{t.uploadTitle}} <span style="color: #DC2626">*</span></h2>
     <p style="font-size: 15.5px; line-height: 1.7; color: #4D5A55">{{t.uploadBody}}</p>
    </div>
    <label for="pfiles" class="drop {{dropCls}}" onDragOver="{{dragOver}}" onDragLeave="{{dragLeave}}" onDrop="{{drop}}" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; min-height: 170px; border-radius: 22px; border: 2px dashed #A9D9CF; background: #F4FBF7; cursor: pointer; text-align: center; padding: 22px">
-    <span class="drop-ic" style="width: 58px; height: 58px; border-radius: 18px; background: #FFFFFF; color: #0E7C4B; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 24px -14px rgba(14,124,75,0.6)"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4"/><path d="M7 9l5-5 5 5"/><path d="M5 20h14"/></svg></span>
+    <span class="drop-ic" style="width: 58px; height: 58px; border-radius: 18px; background: #FFFFFF; color: #14A05A; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 24px -14px rgba(20,160,90,0.6)"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4"/><path d="M7 9l5-5 5 5"/><path d="M5 20h14"/></svg></span>
     <b style="font-size: 17px; color: #0F1F1A">{{t.dropTitle}}</b>
     <span style="font-size: 13.5px; color: #5E6B66">{{t.dropSub}}</span>
     <input id="pfiles" type="file" multiple="multiple" accept="image/*,application/pdf,.pdf" onChange="{{onFiles}}" style="position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none">
@@ -778,7 +778,7 @@ body{overscroll-behavior-x:none}
     <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px">
      <sc-for list="{{fileList}}" as="f" hint-placeholder-count="2">
       <li class="fitem" style="display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 16px; background: #F7FAF9; border: 1px solid #E2EFE7">
-       <span style="flex: none; width: 46px; height: 46px; border-radius: 12px; overflow: hidden; background: #E6F2EA; color: #0E7C4B; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 800; background-image: {{f.bg}}; background-size: cover; background-position: center">{{f.badge}}</span>
+       <span style="flex: none; width: 46px; height: 46px; border-radius: 12px; overflow: hidden; background: #E6F2EA; color: #14A05A; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 800; background-image: {{f.bg}}; background-size: cover; background-position: center">{{f.badge}}</span>
        <span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px"><b dir="auto" style="font-size: 14.5px; color: #0F1F1A; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{f.name}}</b><span style="font-size: 12.5px; color: #5E6B66; display: flex; align-items: center; gap: 8px">{{f.size}}<span class="fst {{f.stCls}}">{{f.stText}}</span></span></span>
        <sc-if value="{{f.retryOn}}" hint-placeholder-val="{{false}}"><button type="button" class="fretry" onClick="{{f.retry}}">{{t.upRetry}}</button></sc-if>
        <button type="button" onClick="{{f.remove}}" aria-label="{{f.aria}}" style="flex: none; width: 36px; height: 36px; border-radius: 10px; border: none; background: transparent; color: #8A9690; font-size: 16px; cursor: pointer">✕</button>
@@ -788,7 +788,7 @@ body{overscroll-behavior-x:none}
    </sc-if>
    <sc-if value="{{fileErr}}" hint-placeholder-val="{{false}}"><span class="fadeup" role="alert" style="font-size: 13.5px; color: #DC2626; font-weight: 700">{{t.fileErr}}</span></sc-if>
    <sc-if value="{{upFixOn}}" hint-placeholder-val="{{false}}"><span class="fadeup" role="alert" style="font-size: 13.5px; color: #B45309; font-weight: 700">{{t.upFix}}</span></sc-if>
-   <sc-if value="{{driveOn}}" hint-placeholder-val="{{false}}"><span style="display: flex; align-items: center; gap: 8px; font-size: 13px; line-height: 1.6; color: #5E6B66"><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#0E7C4B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>{{t.upSafe}}</span></sc-if>
+   <sc-if value="{{driveOn}}" hint-placeholder-val="{{false}}"><span style="display: flex; align-items: center; gap: 8px; font-size: 13px; line-height: 1.6; color: #5E6B66"><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#14A05A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>{{t.upSafe}}</span></sc-if>
    <sc-if value="{{canSend}}" hint-placeholder-val="{{false}}"><a class="pill" href="{{waHref}}" target="_blank" rel="noopener" onClick="{{sendLink}}" style="height: 60px; border-radius: 16px; border: none; background: #25D366; color: #FFFFFF; display: flex; align-items: center; justify-content: center; gap: 10px; font-weight: 800; font-size: 17px; cursor: pointer; box-shadow: 0 18px 30px -18px rgba(37,211,102,0.9); text-decoration: none"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.03c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.8-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.37-.43.5-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.21.55.33.07.12.07.69-.17 1.37z"/></svg>{{t.sendWa}}</a></sc-if>
    <sc-if value="{{cantSend}}" hint-placeholder-val="{{true}}"><button type="button" class="pill {{sendCls}} {{sendBusy}}" onClick="{{send}}" aria-disabled="true" style="opacity: 0.5; cursor: not-allowed; box-shadow: none; height: 60px; border-radius: 16px; border: none; background: #25D366; color: #FFFFFF; display: flex; align-items: center; justify-content: center; gap: 10px; font-weight: 800; font-size: 17px"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.03c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.8-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.37-.43.5-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.21.55.33.07.12.07.69-.17 1.37z"/></svg><span>{{sendLabel}}</span></button></sc-if>
   </div>
@@ -973,7 +973,7 @@ class Component extends DCLogic {
       } catch (x) {}
     }
     if (typeof window !== 'undefined' && !this._psOn) { this._psOn = true; window.addEventListener('pageshow', (e) => { const l = this._detectLang(); if (l !== this.state.lang) this.setState({ lang: l }); }); }
-    const st = this.state, accent = '#0E7C4B';
+    const st = this.state, accent = '#3FD486';
     const lang = st.lang, t = window.__bsText ? window.__bsText(this.TT[lang], lang, st.cms) : this.TT[lang], rtl = lang === 'ar';
     const tr = (o) => (o && (o[lang] || o.en)) || '';
     const LN = ['ar', 'en', 'ru', 'tm'];
@@ -989,7 +989,7 @@ class Component extends DCLogic {
       tzLabel = tz.split('/').pop().replace(/_/g, ' ') + (p ? ' · ' + p.value : '');
     } catch (e) {}
     const base = 'cursor: pointer; border-radius: 16px; font: inherit; ';
-    const on = 'background: #0E7C4B; color: #FFFFFF; border: 1px solid #0E7C4B', off = 'background: #F2F8F4; color: #1D2E28; border: 1px solid #E2EFE7';
+    const on = 'background: #3FD486; color: #0B1813; border: 1px solid #14A05A', off = 'background: #F2F8F4; color: #1D2E28; border: 1px solid #E2EFE7';
     const days = DAYS.map((d, i) => {
       const mid = at(d, 13, 0);
       return { name: fmt(mid, { weekday: 'long' }), num: fmt(mid, { day: 'numeric' }),
@@ -1034,7 +1034,7 @@ class Component extends DCLogic {
       style: 'height: 42px; padding: 0 18px; border-radius: 999px; cursor: pointer; font-size: 15px; font-weight: 600; ' + (st.filter === k ? on : 'background: #FFFFFF; color: #1D2E28; border: 1px solid rgba(29,46,40,0.14)')
     }));
     const dot = (active, done) => 'width: 30px; height: 30px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 14px; ' +
-      (active ? 'background: #0E7C4B; color: #FFFFFF; border: 1px solid #0E7C4B; transform: scale(1.08)' : done ? 'background: #E8F7EE; color: #0E7C4B; border: 1px solid #BFE3DC' : 'background: #FFFFFF; color: #8A9690; border: 1px solid #DCE6E0');
+      (active ? 'background: #3FD486; color: #0B1813; border: 1px solid #14A05A; transform: scale(1.08)' : done ? 'background: #E8F7EE; color: #14A05A; border: 1px solid #BFE3DC' : 'background: #FFFFFF; color: #8A9690; border: 1px solid #DCE6E0');
     return {
       t, lang, dir: rtl ? 'rtl' : 'ltr', n1: rtl ? '١' : '1', n2: rtl ? '٢' : '2',
       fontBody: lang === 'ru' ? "'IBM Plex Sans', 'Tajawal', system-ui, sans-serif" : "'Tajawal', 'IBM Plex Sans', system-ui, sans-serif",
