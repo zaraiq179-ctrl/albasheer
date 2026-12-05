@@ -1007,7 +1007,7 @@ class Component extends DCLogic {
       _title: (() => { try { document.title = this.DOCS[this.di].name[lang] + ' — ' + ({ ar: 'البشير للعلاج في الهند', en: 'Al-Basheer Healthcare India', ru: 'Al-Basheer — лечение в Индии', tm: 'Al-Basheer — Hindistanda bejergi' })[lang]; } catch (e) {} return ''; })(),
       fontBody: lang === 'ru' ? "'IBM Plex Sans', 'Tajawal', system-ui, sans-serif" : "'Tajawal', 'IBM Plex Sans', system-ui, sans-serif",
       fontHead: lang === 'ru' ? "'IBM Plex Sans', 'Tajawal', sans-serif" : "'Tajawal', 'IBM Plex Sans', sans-serif",
-      curLang: ({ ar: 'ع', en: 'EN', ru: 'RU', tm: 'TM' })[lang],
+      curLang: ({ ar: 'AR', en: 'EN', ru: 'RU', tm: 'TM' })[lang],
       langsFull: LN.map((k, i) => ({ name: ['العربية', 'English', 'Русский', 'Türkmençe'][i], pressed: k === lang ? 'true' : 'false', cls: k === lang ? 'on' : '',
         pick: () => { this._saveLang(k); this.setState({ lang: k, langPop: false }); } })),
       langPop: this.state.langPop, langPopA: this.state.langPop ? 'true' : 'false',

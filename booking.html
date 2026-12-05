@@ -1038,7 +1038,7 @@ class Component extends DCLogic {
     return {
       t, lang, dir: rtl ? 'rtl' : 'ltr', n1: rtl ? '١' : '1', n2: rtl ? '٢' : '2',
       fontBody: lang === 'ru' ? "'IBM Plex Sans', 'Tajawal', system-ui, sans-serif" : "'Tajawal', 'IBM Plex Sans', system-ui, sans-serif",
-      curLang: ({ ar: 'ع', en: 'EN', ru: 'RU', tm: 'TM' })[lang],
+      curLang: ({ ar: 'AR', en: 'EN', ru: 'RU', tm: 'TM' })[lang],
       langsFull: LN.map((k, i) => ({ name: ['العربية', 'English', 'Русский', 'Türkmençe'][i], pressed: k === lang ? 'true' : 'false', cls: k === lang ? 'on' : '',
         pick: () => { this._saveLang(k); this.setState({ lang: k, langPop: false }); try { document.documentElement.lang = k; document.documentElement.dir = k === 'ar' ? 'rtl' : 'ltr'; } catch (e) {} } })),
       langPop: st.langPop, langPopA: st.langPop ? 'true' : 'false',
