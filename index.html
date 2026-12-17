@@ -1119,6 +1119,25 @@ body{overscroll-behavior-x:none}
   .bs #journey .stack-card{padding-bottom:62px !important}
   .bs #journey .stack-card svg[preserveAspectRatio]{bottom:12px !important;height:42px !important}
 }
+
+/* ================= every phone rail: the card in view pops and lights up ================= */
+@media (max-width:760px){
+  .bs #doctors .dgrid > *,.bs #services .stagger > *,.bs #hospitals .stagger > *,.bs #stories .stagger > *{
+    animation:none !important;opacity:.45 !important;transform:scale(.93) !important;transform-origin:50% 50%;
+    transition:transform .6s cubic-bezier(.34,1.56,.64,1),opacity .35s ease,box-shadow .45s ease,border-color .35s ease !important}
+  .bs #doctors .dgrid > .on,.bs #services .stagger > .on,.bs #hospitals .stagger > .on,.bs #stories .stagger > .on,
+  .bs #doctors .dgrid:not(:has(.on)) > :first-child,.bs #services .stagger:not(:has(.on)) > :first-child,.bs #hospitals .stagger:not(:has(.on)) > :first-child,.bs #stories .stagger:not(:has(.on)) > :first-child{
+    opacity:1 !important;transform:scale(1) !important}
+  /* dark doctor cards: green ring + glow */
+  .bs #doctors .dgrid > .on{box-shadow:0 0 0 2px rgba(63,212,134,.75),0 22px 44px -20px rgba(63,212,134,.6) !important}
+  /* light cards: green edge + soft lift */
+  .bs #services .stagger > .on,.bs #hospitals .stagger > .on,.bs #stories .stagger > .on{
+    border-color:rgba(63,212,134,.7) !important;box-shadow:0 0 0 1px rgba(63,212,134,.45),0 22px 40px -22px rgba(20,160,90,.45) !important}
+  /* room for the glow inside each scroller */
+  .bs #doctors .dgrid,.bs #services .stagger,.bs #hospitals .stagger,.bs #stories .stagger{padding-top:12px !important;padding-bottom:36px !important;margin-bottom:-22px !important}
+  @media (prefers-reduced-motion: reduce){
+    .bs #doctors .dgrid > *,.bs #services .stagger > *,.bs #hospitals .stagger > *,.bs #stories .stagger > *{transform:none !important;transition:opacity .2s ease !important}}
+}
 </style>
 </head>
 <body>
@@ -1948,28 +1967,32 @@ class Component extends DCLogic {
     setTimeout(() => { this._restoring = false; }, 1400);
   }
   _initJourney() {
-    // phone: the step card in view lights up and pops; the others stay dim
-    const SEL = '#journey > div > div:nth-child(2)';
-    let raf = 0;
-    const pick = () => {
-      raf = 0;
-      const rail = document.querySelector(SEL); if (!rail) return;
-      const cards = rail.querySelectorAll('.stack-card'); if (!cards.length) return;
+    // phone rails: the card in view lights up and pops; the others stay dim
+    const RAILS = ['#journey > div > div:nth-child(2)', '#doctors .dgrid', '#services .stagger', '#hospitals .stagger', '#stories .stagger'];
+    const ALL = RAILS.join(', ');
+    const dirty = new Set(); let raf = 0;
+    const pick = (rail) => {
+      const cards = rail.children; if (!cards.length) return;
+      if (rail.scrollWidth <= rail.clientWidth + 4) { [].forEach.call(cards, c => c.classList.remove('on')); return; }
       const R = rail.getBoundingClientRect(); let best = null, bv = -1;
-      cards.forEach(c => { const r = c.getBoundingClientRect(); const v = Math.min(r.right, R.right) - Math.max(r.left, R.left); if (v > bv) { bv = v; best = c; } });
-      cards.forEach(c => { const on = c === best; if (c.classList.contains('on') !== on) c.classList.toggle('on', on); });
+      [].forEach.call(cards, c => { const r = c.getBoundingClientRect(); const v = Math.min(r.right, R.right) - Math.max(r.left, R.left); if (v > bv) { bv = v; best = c; } });
+      [].forEach.call(cards, c => { const on = c === best; if (c.classList.contains('on') !== on) c.classList.toggle('on', on); });
     };
-    const q = () => { if (!raf) raf = requestAnimationFrame(pick); };
-    document.addEventListener('scroll', (e) => { const t = e.target; if (t && t.matches && t.matches(SEL)) q(); }, { capture: true, passive: true });
-    window.addEventListener('resize', q, { passive: true });
+    const flush = () => { raf = 0; dirty.forEach(pick); dirty.clear(); };
+    const q = (rail) => { if (rail) dirty.add(rail); else document.querySelectorAll(ALL).forEach(r => dirty.add(r)); if (!raf) raf = requestAnimationFrame(flush); };
+    document.addEventListener('scroll', (e) => { const t = e.target; if (t && t.matches && t.matches(ALL)) q(t); }, { capture: true, passive: true });
+    window.addEventListener('resize', () => q(), { passive: true });
     document.addEventListener('click', (e) => {
-      const c = e.target && e.target.closest && e.target.closest('#journey .stack-card'); if (!c || c.classList.contains('on')) return;
-      const rail = c.parentElement; if (!rail || rail.scrollWidth <= rail.clientWidth + 4) return;
+      const tg = e.target; if (!tg || !tg.closest) return;
+      const rail = tg.closest(ALL); if (!rail || rail.scrollWidth <= rail.clientWidth + 4) return;
+      let c = tg; while (c && c.parentElement !== rail) c = c.parentElement;
+      if (!c || c.classList.contains('on')) return;
+      e.preventDefault(); e.stopPropagation();
       try { c.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'start' }); } catch (x) {}
-    });
-    try { const io = new IntersectionObserver((es) => { if (es.some(en => en.isIntersecting)) q(); }, { rootMargin: '200px 0px' });
-      const watch = () => { const j = document.querySelector('#journey'); if (j) io.observe(j); else setTimeout(watch, 300); }; watch(); } catch (x) {}
-    setTimeout(q, 400);
+    }, true);
+    try { const io = new IntersectionObserver((es) => es.forEach(en => { if (en.isIntersecting) en.target.querySelectorAll(ALL).forEach(r => q(r)); }), { rootMargin: '200px 0px' });
+      const watch = () => { const secs = document.querySelectorAll('#journey, #doctors, #services, #hospitals, #stories'); if (secs.length) secs.forEach(x => io.observe(x)); else setTimeout(watch, 300); }; watch(); } catch (x) {}
+    setTimeout(() => q(), 400); setTimeout(() => q(), 1500);
   }
   _initGallery() {
     if (this._pgOn || typeof window === 'undefined') return;

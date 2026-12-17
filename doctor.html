@@ -768,6 +768,25 @@ body{overscroll-behavior-x:none}
   .bs #journey .stack-card{padding-bottom:62px !important}
   .bs #journey .stack-card svg[preserveAspectRatio]{bottom:12px !important;height:42px !important}
 }
+
+/* ================= every phone rail: the card in view pops and lights up ================= */
+@media (max-width:760px){
+  .bs #doctors .dgrid > *,.bs #services .stagger > *,.bs #hospitals .stagger > *,.bs #stories .stagger > *{
+    animation:none !important;opacity:.45 !important;transform:scale(.93) !important;transform-origin:50% 50%;
+    transition:transform .6s cubic-bezier(.34,1.56,.64,1),opacity .35s ease,box-shadow .45s ease,border-color .35s ease !important}
+  .bs #doctors .dgrid > .on,.bs #services .stagger > .on,.bs #hospitals .stagger > .on,.bs #stories .stagger > .on,
+  .bs #doctors .dgrid:not(:has(.on)) > :first-child,.bs #services .stagger:not(:has(.on)) > :first-child,.bs #hospitals .stagger:not(:has(.on)) > :first-child,.bs #stories .stagger:not(:has(.on)) > :first-child{
+    opacity:1 !important;transform:scale(1) !important}
+  /* dark doctor cards: green ring + glow */
+  .bs #doctors .dgrid > .on{box-shadow:0 0 0 2px rgba(63,212,134,.75),0 22px 44px -20px rgba(63,212,134,.6) !important}
+  /* light cards: green edge + soft lift */
+  .bs #services .stagger > .on,.bs #hospitals .stagger > .on,.bs #stories .stagger > .on{
+    border-color:rgba(63,212,134,.7) !important;box-shadow:0 0 0 1px rgba(63,212,134,.45),0 22px 40px -22px rgba(20,160,90,.45) !important}
+  /* room for the glow inside each scroller */
+  .bs #doctors .dgrid,.bs #services .stagger,.bs #hospitals .stagger,.bs #stories .stagger{padding-top:12px !important;padding-bottom:36px !important;margin-bottom:-22px !important}
+  @media (prefers-reduced-motion: reduce){
+    .bs #doctors .dgrid > *,.bs #services .stagger > *,.bs #hospitals .stagger > *,.bs #stories .stagger > *{transform:none !important;transition:opacity .2s ease !important}}
+}
 </style>
 </head>
 <body>
